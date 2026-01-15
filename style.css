@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --azul-escuro: #1E3A5F;
+    --azul-claro: #2FB7B3;
+    --cinza-texto: #333;
+    --branco: #fff;
+}
+
+body {
+    background: linear-gradient(180deg, #ffffff, #eef7f7);
+    color: var(--cinza-texto);
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* LOGO */
+.logo-topo {
+    margin: 20px 0;
+}
+
+.logo-topo img {
+    max-width: 320px;
+    transition: transform 0.3s ease;
+}
+
+.logo-topo img:hover {
+    transform: scale(1.05);
+}
+
+/* CONTEÚDO */
+.content {
+    max-width: 900px;
+    text-align: center;
+}
+
+/* BENEFÍCIOS */
+.beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 30px 0;
+}
+
+.beneficio {
+    background: white;
+    padding: 16px;
+    border-left: 5px solid var(--azul-claro);
+    border-radius: 10px;
+}
+
+/* BOTÕES */
+.contato-botoes {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.btn-contato {
+    background: var(--azul-escuro);
+    color: var(--branco);
+    padding: 18px 32px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-contato:hover {
+    transform: scale(1.05);
+    background: #162b46;
+}
+
+.btn-whatsapp {
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro));
+    color: white;
+    padding: 18px 32px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* PULSO */
+.pulse {
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(47,183,179,.6); }
+    70% { box-shadow: 0 0 0 25px rgba(47,183,179,0); }
+    100% { box-shadow: 0 0 0 0 rgba(47,183,179,0); }
+}
+
+/* ANIMAÇÕES */
+.fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+    transition: .8s;
+}
+
+/* MOBILE */
+@media (max-width:600px){
+    .logo-topo img { max-width: 240px; }
+}
